@@ -1,0 +1,12 @@
+flask
+python-dotenv
+numpy
+pandas
+requests
+transformers
+sentencepiece
+scikit-learn
+nltk
+beautifulsoup4
+tqdm
+pymupdf
